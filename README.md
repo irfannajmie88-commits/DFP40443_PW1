@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CourtBook - Practical Work 1
 
 **Full Name:** IRFAN NAJMI BIN AFTA ASWADI  
@@ -36,3 +37,6 @@ phpMyAdmin, or a database. You only need Laragon with Apache and PHP.
 ## Before submission
 Test login, booking, cart, remove booking, login lockout, session timeout and logout.
 Save actual screenshots in the `screenshots` folder before submitting.
+=======
+# DFP40443_PW1
+>>>>>>> 9902bf00f8c85a794fac238c8247464d9ce73d56
